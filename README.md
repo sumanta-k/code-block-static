@@ -30,3 +30,4 @@ import ReactDOM from "react-dom/client";
 const domNode = document.getElementById("root"); // inside html tag , there is a id called "root" , targeting that
 const root = createRoot(domNode); // from now on react will take over the managing the DOM inside it through "domNode"
 ```
+<img width="943" height="476" alt="nestedComponents" src="https://github.com/user-attachments/assets/8d005b0b-efb0-4c9f-90e0-8c80714c5a83" />
