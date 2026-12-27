@@ -23,8 +23,9 @@ npm install
 npm run dev
 ```
 
-### How react-jsx is actually parsing jsx and turning them into appropriate html code.
-
+### How react-jsx is actually working under the hood !
+- it first create a root node which works as main node.
+- inside of that main/root node all the other nodes(nested node) goes inside of it.
 ```jsx
 import ReactDOM from "react-dom/client";
 const domNode = document.getElementById("root"); // inside html tag , there is a id called "root" , targeting that
